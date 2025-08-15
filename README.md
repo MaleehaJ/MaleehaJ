@@ -3,6 +3,7 @@ I am a Business Intelligence Analyst with a passion for turning raw data into me
 My skills include Business Analytics, Story Telling, SQL and data visualization. 
 
 Here are some of the products I have recently worked on:
+
 Customer Segmentation Analysis(Zomato Dataset)
 - Built an interactive Tableau dashboard analysing customer demographics, order patterns, and cuisine preferences.
 - Delivered insights on high-value customer segmentation to improve marketing strategies.
